@@ -33,4 +33,4 @@ changes, update the tables here to match.
 The Paper button links to the arXiv PDF, <https://arxiv.org/pdf/2610.18868>, and the arXiv button to the abstract page,
 <https://arxiv.org/abs/2610.18868>. The two Hugging Face buttons link to the model
 weights, <https://huggingface.co/gordonhu/Tev-27B> and <https://huggingface.co/gordonhu/Tev-320B>, and the X button to
-the launch post. The code and data buttons are marked "soon"; swap in the real links once they exist.
+the launch post. The Code button links to the GitHub repo, <https://github.com/adobe-research/Tev>.
