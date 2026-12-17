@@ -71,6 +71,11 @@ code, .mono { font-family: var(--mono); font-size: .86em; }
   text-wrap: balance;
 }
 .hero h1 .name { color: var(--crimson); }
+.hero .venue {
+  display: inline-block; margin-top: 18px; padding: 4px 16px; border-radius: 999px;
+  background: var(--red-card); border: 1px solid var(--red-line);
+  color: var(--crimson); font-size: 18px; font-weight: 700; letter-spacing: .06em;
+}
 .authors { margin: 26px auto 0; max-width: 820px; font-size: 20px; line-height: 1.8; }
 .authors a { color: var(--ink); text-decoration: none; font-weight: 600; white-space: nowrap; }
 .authors a:hover { color: var(--crimson); }
